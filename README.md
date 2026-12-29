@@ -2,13 +2,15 @@
 
 Tandem 通过 USB 将 iPad 用作 Mac 扩展屏，也能显示电脑性能和本地待办。
 
-**发布进度**　电脑端配套程序正在签名和测试，尚未开放下载。使用扩展屏和实时监控都需要电脑端。以下步骤供了解使用要求及已有测试版本的用户参考。
+[**下载 Mac 配套程序 0.5**](https://github.com/michaelabcabc/Tandem-iPad/releases/download/mac-0.5/Tandem-Mac-0.5.zip) · [版本说明与文件校验](https://github.com/michaelabcabc/Tandem-iPad/releases/tag/mac-0.5)
+
+需要 macOS 14 或更高版本。解压后把 Tandem 拖入「应用程序」。扩展屏和实时监控都需要在 iPad 上同时运行 Tandem。仅连接你信任的设备。
 
 [提交问题或联系维护者](https://github.com/michaelabcabc/Tandem-iPad/issues) · [隐私政策](privacy.md)
 
 ## 第一次连接
 
-1. 在 iPad 上打开 Tandem。目标系统为 iPadOS 13 或更高版本。建议把 iPad 横放。
+1. 在 iPad 上打开 Tandem。需要 iPadOS 13 或更高版本。建议把 iPad 横放。
 2. 在搭载 Apple 芯片、运行 macOS 14 或以上版本的 Mac 安装配套程序。用支持传输数据的 USB 线连接 iPad，解锁后仅信任你自己的电脑。
 3. 在 Mac 上点「测试画面」。如果 iPad 出现图案，USB 画面传输已经正常。点「结束测试」退出。测试画面会占用扩展屏试用时间。
 4. 点「连接 iPad」，按系统提示允许屏幕录制。用 Mac 的鼠标把窗口拖到 iPad。若拖错了方向，在 Mac 的「系统设置」中打开「显示器」，查看或调整两块屏幕的排列。
@@ -41,13 +43,15 @@ Tandem 通过 USB 将 iPad 用作 Mac 扩展屏，也能显示电脑性能和本
 
 Use iPad as a Mac display over USB, check computer performance and manage local tasks.
 
-**Availability**　The desktop companion is undergoing signing and testing. It is not yet available for public download. Both Extended Display and live metrics require it. The steps below describe the requirements and help users who already have a test build.
+[**Download Tandem for Mac 0.5**](https://github.com/michaelabcabc/Tandem-iPad/releases/download/mac-0.5/Tandem-Mac-0.5.zip) · [Release notes and checksum](https://github.com/michaelabcabc/Tandem-iPad/releases/tag/mac-0.5)
+
+Requires macOS 14 or later. Unzip the download and drag Tandem to Applications. Extended Display and live metrics require Tandem running on your iPad. Connect only devices you trust.
 
 [Contact the maintainer](https://github.com/michaelabcabc/Tandem-iPad/issues) · [Privacy policy](privacy.md)
 
 ### First connection
 
-1. Open Tandem on iPad. The target system is iPadOS 13 or later. Landscape orientation works best.
+1. Open Tandem on iPad. Requires iPadOS 13 or later. Landscape orientation works best.
 2. Install the companion on a Mac with Apple silicon running macOS 14 or later. Connect iPad using a USB data cable, unlock it and trust only your own computer.
 3. On Mac, select 测试画面 (Test Pattern) to check the USB video connection. Select 结束测试 to stop. Visible test video uses display trial time.
 4. Select 连接 iPad (Connect iPad). Allow screen recording on the Mac if prompted. Use the Mac mouse to drag a window onto iPad. Check the display arrangement in System Settings under Displays if windows move in an unexpected direction.
